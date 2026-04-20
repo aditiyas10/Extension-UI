@@ -1,6 +1,6 @@
 # Frontend Mentor - Browser extensions manager UI solution
 
-This is a solution to the [Browser extensions manager UI challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/browser-extension-manager-ui-yNZnOfsMAp). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+This is a solution to the [Browser extensions manager UI challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/browser-extension-manager-ui-yNZnOfsMAp). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
 ## Table of contents
 
@@ -12,11 +12,7 @@ This is a solution to the [Browser extensions manager UI challenge on Frontend M
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
-
-**Note: Delete this note and update the table of contents based on what sections you keep.**
 
 ## Overview
 
@@ -33,15 +29,7 @@ Users should be able to:
 
 ### Screenshot
 
-![](./screenshot.jpg)
-
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
-
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
+![](./screenshot.PNG)
 
 ### Links
 
@@ -57,48 +45,34 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 - Flexbox
 - CSS Grid
 - Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
-
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+Working on this Extension UI challenge helped me go beyond basic layout building and understand how real-world interfaces are structured and behave.
 
-To see how you can add code snippets, see below:
+I learned how to break down a complex UI into smaller, manageable components, making the code more organized and scalable. This improved the way I approach structuring HTML and thinking about layouts before writing any code.
 
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
-```css
-.proud-of-this-css {
-  color: papayawhip;
-}
-```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
-```
+I also strengthened my skills in CSS, especially using Flexbox and Grid together to create responsive and flexible layouts. Instead of just making things “fit,” I started thinking about how elements should adapt across different screen sizes.
 
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
+Another key takeaway was handling interactivity using JavaScript. I practiced manipulating the DOM, managing UI states like active or toggled elements, and making the interface feel more dynamic and responsive to user actions.
 
-**Note: Delete this note and the content within this section and replace with your own learnings.**
+This challenge also trained my attention to detail. Matching spacing, colors, and typography with the design pushed me to be more precise, which is crucial for building professional-looking interfaces.
+
+Finally, I improved my overall development workflow by structuring my project better, writing cleaner code, and preparing it for deployment and portfolio use.
+
+Overall, this project helped me think more like a frontend developer, not just someone who writes code, but someone who solves UI problems effectively.
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
+Moving forward, I want to focus on improving how I build scalable and maintainable user interfaces. While I was able to complete this project, I realized that my structure and approach can still be optimized, especially when dealing with more complex layouts.
 
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+I plan to deepen my understanding of CSS layout techniques, particularly mastering when to use Flexbox versus Grid in more advanced scenarios. I also want to improve my responsiveness strategy so layouts adapt more naturally across different devices, not just by resizing but by rethinking the structure when needed.
 
-### Useful resources
+Another area I want to develop is writing cleaner and more efficient JavaScript. I aim to better manage UI states and reduce repetitive code by applying more structured logic and patterns.
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+In the near future, I also want to start learning a modern framework like React to make building interactive interfaces more efficient and scalable.
 
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+Lastly, I want to continue practicing by working on more challenges, focusing not just on completing them, but on improving code quality, consistency, and attention to detail in every project.
 
 ## Author
 
@@ -107,9 +81,3 @@ Use this section to outline areas that you want to continue focusing on in futur
 - Twitter - [@yourusername](https://www.twitter.com/yourusername)
 
 **Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
-
-## Acknowledgments
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
